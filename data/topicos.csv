@@ -1,0 +1,8 @@
+id,topico,minutos,prerequisito,pratica
+1,Variáveis e tipos,30,,Criar um cadastro com nome e idade
+2,Condicionais,30,1,Verificar se uma pessoa é maior de idade
+3,Laços de repetição,45,2,Imprimir a tabuada de um número
+4,Listas,40,3,Somar as notas de uma lista
+5,Dicionários,40,4,Montar uma agenda de contatos
+6,Funções,50,3,Criar uma calculadora com funções
+7,Arquivos,45,6,Salvar a agenda em um arquivo
