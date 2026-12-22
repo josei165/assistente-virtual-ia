@@ -10,8 +10,11 @@ Sem o Ollama, o app mostra a resposta direta da base.
 
 ## Os 6 passos
 1. [Documentação](docs/documentacao.md)
-2. [Base de conhecimento](data/topicos.csv)
-3. [Prompt](src/prompt.txt)
+2. Base de conhecimento: [dados](data/topicos.csv) e [explicação](docs/base-conhecimento.md)
+3. Prompts: [prompt](src/prompt.txt) e [explicação](docs/prompts.md)
 4. [Aplicação](src/app.py)
 5. [Avaliação](docs/avaliacao.md)
-6. [Pitch](docs/pitch.md)
+6. [Pitch (roteiro)](docs/pitch.md)
+
+## Vídeo do pitch
+[LINK_DO_SEU_VIDEO](https://www.youtube.com/watch?v=zdvnwDkw_5o)
