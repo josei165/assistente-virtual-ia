@@ -15,4 +15,4 @@ Modelo usado: llama3.2
 - Acertos antes dos ajustes: 1 de 4 perguntas testadas.
 - Acertos depois dos ajustes: 5 de 5 (a pergunta sobre listas não foi repetida após a regra 6).
 - Respostas inventadas depois dos ajustes: 0.
-- Clareza: não avaliada
+- Clareza: não avaliada- Observação: o modelo às vezes ignorava a regra 6 e continuava explicando assuntos fora da base. Por isso o código passou a cortar a resposta quando ela contém a frase "Não tenho essa informação na minha base."

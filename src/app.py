@@ -47,7 +47,9 @@ def responder(pergunta, topicos, feitos):
     base = "\n".join(str(t) for t in topicos)
     sistema = f'{(RAIZ / "prompt.txt").read_text(encoding="utf-8")}\nBASE:\n{base}\nCONCLUÍDOS: {sorted(feitos)}\nPLANO:\n{texto_plano}'
     try:
-        return perguntar_ia(sistema, pergunta)
+        resposta = perguntar_ia(sistema, pergunta)
+        frase = "Não tenho essa informação na minha base."
+        return frase if frase in resposta else resposta
     except OSError:
         return "(IA indisponível, resposta direta da base)\n" + (texto_plano if minutos else formatar(topicos))
 
